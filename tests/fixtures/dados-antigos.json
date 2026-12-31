@@ -1,0 +1,211 @@
+{
+  "proposals": [
+    {
+      "id": "6df3232e-7c4c-4cc9-82a0-2d1af3d059f9",
+      "createdAt": "2026-12-31T18:30:05.337Z",
+      "updatedAt": "2026-12-31T18:30:05.337Z",
+      "meta": {
+        "number": "00044/2026",
+        "date": "Campo Grande - MS, 15 de mai. de 2026.",
+        "client": "CLIENTE EXEMPLO",
+        "contact": "Contato Exemplo",
+        "title": "Execução de Redes de Distribuição Urbana e Iluminação Pública",
+        "enterprise": "Residencial Exemplo",
+        "location": "Campo Grande/MS"
+      },
+      "blocks": {
+        "opening": "Conforme solicitado, enviamos proposta de EXECUÇÃO DE REDES DE DISTRIBUIÇÃO URBANA E ILUMINAÇÃO PÚBLICA, a ser realizada no Residencial Exemplo na cidade de Campo Grande/MS, tendo como premissas as seguintes informações:",
+        "scope": "Construção de rede de distribuição de energia elétrica urbana, MT e BT do Residencial Exemplo.\n\nLocal da Obra: Campo Grande/MS.\n\n1. Implantação de todos os postes e demais itens conforme projeto.\n2. Montagem eletromecânica das redes, MT e BT com cabos e acessórios.\n3. Montagem eletromecânica dos postos de transformadores.\n4. Concretagem de base de postes, conforme exigência da concessionária e detalhe previsto em projeto.\n5. Conferência e validação da lista de materiais contidas nos anexos, para aquisição pela CONTRATADA.\n6. Registro de ART de execução.\n7. Doação junto a concessionária.",
+        "compliance": "A contratada deverá cumprir integralmente as exigências técnicas, normativas e documentais da concessionária Energisa, incluindo utilização de materiais homologados, observância das normas NBR e NR aplicáveis, e apresentação de toda a documentação técnica exigida para aceite da obra, sob pena de retenção de pagamentos até a regularização.",
+        "notes": "1. Os valores dos materiais são estimados, assim, poderão sofrer alteração em virtude do refinamento do escopo do projeto.\n2. A proposta em questão contempla o faturamento direto à RUCAD ENGENHARIA na aquisição dos materiais necessários para a realização dos serviços (empreitada global), EXCETO: postes e transformadores.\n3. Na execução dos serviços por terceiros, os materiais e equipamentos utilizados na execução direta da obra pelo interessado devem ser novos e de fornecedores homologados pela Energisa MS, acompanhados das respectivas notas fiscais e termos de garantia dos fabricantes, sendo vedada a utilização de materiais ou equipamentos reformados ou reaproveitados, por tratar-se de ativos a serem incorporados.\n4. A RUCAD ENGENHARIA será responsável por todo o transporte interno no canteiro de obras, dos materiais e equipamentos, tanto o seu transporte vertical como horizontal.\n5. Os valores referentes ao FRETE, previstos no escopo de materiais, poderão ser dispensados caso a contratada utilize fornecedores homologados sediados na mesma cidade da obra ou que ofereçam entrega gratuita.\n6. O prazo estimado para fabricação, transporte e entrega de materiais críticos como postes e transformadores é de aproximadamente 60 dias, considerando os fornecedores base desta proposta. Caso haja necessidade de acelerar o cronograma, o contratante poderá optar por fornecedores de outras praças que ofereçam prazos reduzidos, ainda que isso possa impactar o custo final.",
+        "guarantees": "O prazo de garantia dos serviços será de 90 (noventa) dias, contados a partir da data de doação da rede à concessionária de energia.\n\nDurante o período de garantia, a Contratada obriga-se a reparar, corrigir, remover, reconstruir ou substituir, às suas expensas, no prazo estabelecido pela fiscalização, quaisquer defeitos, falhas ou incorreções resultantes da execução dos serviços, ainda que ocultos, nos termos do art. 618 do Código Civil Brasileiro.\n\nNos casos de vícios ocultos, o prazo de garantia será contado a partir da constatação do defeito, observando-se o disposto no referido artigo.",
+        "payment": "30 DDL"
+      },
+      "investment": {
+        "tables": [
+          {
+            "id": "b019d59d-3501-48e9-a476-2cd89f6e55fa",
+            "title": "Materiais (Faturamento Direto)",
+            "rows": [
+              {
+                "id": "1194fd17-e9bf-4b23-bb6f-43a1f08fc22b",
+                "item": "1",
+                "description": "Postes (Concreto Circular)\n- 6 CC 12m/1.000 daN\n- 2 CC 11m/1.500 daN\n- 5 CC 11m/600 daN\n- 1 CC 10m/600 daN",
+                "value": 39470
+              },
+              {
+                "id": "f53493ee-1995-4aa9-8f34-745cf4f9d08e",
+                "item": "2",
+                "description": "Transformadores\n- 1 Transformador 75 kVA (13,8 kV | 220/127V)\n- 5 Transformadores 112,5 kVA (13,8 kV | 220/127V)",
+                "value": 116630
+              },
+              {
+                "id": "628e0027-9c53-4711-a854-4e0ef4e8e67b",
+                "item": "3",
+                "description": "Frete (postes e transformadores)",
+                "value": 7900
+              }
+            ]
+          },
+          {
+            "id": "abf08967-717d-4874-a3b5-f99a17eb060e",
+            "title": "Serviços (Empreitada Global)",
+            "rows": [
+              {
+                "id": "4dff17a8-bc1d-4aab-b534-3883e345fcbe",
+                "item": "1",
+                "description": "Serviços\n- Infraestrutura e Obras Civis\n- Montagem de Estruturas e Posteamento\n- Instalações Elétricas e Equipamentos\n- Comissionamento da RDU\n- Incluso deslocamento, alimentação da equipe técnica",
+                "value": 68000
+              },
+              {
+                "id": "2ecc5226-2777-4bc1-8891-9790f52e23f5",
+                "item": "2",
+                "description": "Materiais\n- Cabos, ferragens, iluminação pública, proteções, miscelâneas, etc.",
+                "value": 178500
+              },
+              {
+                "id": "c0d4906c-ba15-4b8e-815b-218ffaf1e0f4",
+                "item": "3",
+                "description": "Impostos e Encargos\n- IRPJ, CSLL, PIS, COFINS, ISS e demais encargos",
+                "value": 0,
+                "label": "Incluso"
+              }
+            ]
+          }
+        ]
+      },
+      "schedule": [
+        {
+          "id": "9702c707-f419-4675-9714-7c3a83375983",
+          "task": "Aprovação da Proposta Comercial 044/26 (até 10 dias)",
+          "responsible": "CLIENTE EXEMPLO",
+          "start": "18/05/26",
+          "end": "28/05/26"
+        },
+        {
+          "id": "6dec46e8-ca5f-4525-994b-f232219a9429",
+          "task": "Aquisição/fabricação dos materiais e entrega no local da obra (até 60 dias)",
+          "responsible": "Fornecedores",
+          "start": "28/05/26",
+          "end": "27/07/26"
+        },
+        {
+          "id": "3ff9468d-d648-4da8-b7e5-256721a5dfd5",
+          "task": "Execução da Obra (por residencial) (até 30 dias)",
+          "responsible": "Rucad Engenharia",
+          "start": "27/07/26",
+          "end": "26/08/26"
+        }
+      ],
+      "scheduleNotes": "1 - Considerando a disponibilidade de todos os materiais.\n2 - Para solicitar a ligação da unidade, a extensão de rede (se houver) deve estar concluída, bem como a execução do Ponto de Entrega, cuja responsabilidade pela execução é da Energisa MS e a mesma dispõe de 120 dias para execução.\n\nTEMPO ESTIMADO TOTAL 100 DIAS",
+      "touchedSections": {}
+    },
+    {
+      "id": "c19a7c12-b0f0-4e58-9d8a-55680f7baa5c",
+      "createdAt": "2026-12-31T18:30:05.476Z",
+      "updatedAt": "2026-12-31T18:30:05.476Z",
+      "meta": {
+        "number": "00044/2026 - cópia",
+        "date": "Campo Grande - MS, 15 de mai. de 2026.",
+        "client": "CLIENTE EXEMPLO",
+        "contact": "Contato Exemplo",
+        "title": "Execução de Redes de Distribuição Urbana e Iluminação Pública",
+        "enterprise": "Residencial Exemplo",
+        "location": "Campo Grande/MS"
+      },
+      "blocks": {
+        "opening": "Conforme solicitado, enviamos proposta de EXECUÇÃO DE REDES DE DISTRIBUIÇÃO URBANA E ILUMINAÇÃO PÚBLICA, a ser realizada no Residencial Exemplo na cidade de Campo Grande/MS, tendo como premissas as seguintes informações:",
+        "scope": "Construção de rede de distribuição de energia elétrica urbana, MT e BT do Residencial Exemplo.\n\nLocal da Obra: Campo Grande/MS.\n\n1. Implantação de todos os postes e demais itens conforme projeto.\n2. Montagem eletromecânica das redes, MT e BT com cabos e acessórios.\n3. Montagem eletromecânica dos postos de transformadores.\n4. Concretagem de base de postes, conforme exigência da concessionária e detalhe previsto em projeto.\n5. Conferência e validação da lista de materiais contidas nos anexos, para aquisição pela CONTRATADA.\n6. Registro de ART de execução.\n7. Doação junto a concessionária.",
+        "compliance": "A contratada deverá cumprir integralmente as exigências técnicas, normativas e documentais da concessionária Energisa, incluindo utilização de materiais homologados, observância das normas NBR e NR aplicáveis, e apresentação de toda a documentação técnica exigida para aceite da obra, sob pena de retenção de pagamentos até a regularização.",
+        "notes": "1. Os valores dos materiais são estimados, assim, poderão sofrer alteração em virtude do refinamento do escopo do projeto.\n2. A proposta em questão contempla o faturamento direto à RUCAD ENGENHARIA na aquisição dos materiais necessários para a realização dos serviços (empreitada global), EXCETO: postes e transformadores.\n3. Na execução dos serviços por terceiros, os materiais e equipamentos utilizados na execução direta da obra pelo interessado devem ser novos e de fornecedores homologados pela Energisa MS, acompanhados das respectivas notas fiscais e termos de garantia dos fabricantes, sendo vedada a utilização de materiais ou equipamentos reformados ou reaproveitados, por tratar-se de ativos a serem incorporados.\n4. A RUCAD ENGENHARIA será responsável por todo o transporte interno no canteiro de obras, dos materiais e equipamentos, tanto o seu transporte vertical como horizontal.\n5. Os valores referentes ao FRETE, previstos no escopo de materiais, poderão ser dispensados caso a contratada utilize fornecedores homologados sediados na mesma cidade da obra ou que ofereçam entrega gratuita.\n6. O prazo estimado para fabricação, transporte e entrega de materiais críticos como postes e transformadores é de aproximadamente 60 dias, considerando os fornecedores base desta proposta. Caso haja necessidade de acelerar o cronograma, o contratante poderá optar por fornecedores de outras praças que ofereçam prazos reduzidos, ainda que isso possa impactar o custo final.",
+        "guarantees": "O prazo de garantia dos serviços será de 90 (noventa) dias, contados a partir da data de doação da rede à concessionária de energia.\n\nDurante o período de garantia, a Contratada obriga-se a reparar, corrigir, remover, reconstruir ou substituir, às suas expensas, no prazo estabelecido pela fiscalização, quaisquer defeitos, falhas ou incorreções resultantes da execução dos serviços, ainda que ocultos, nos termos do art. 618 do Código Civil Brasileiro.\n\nNos casos de vícios ocultos, o prazo de garantia será contado a partir da constatação do defeito, observando-se o disposto no referido artigo.",
+        "payment": "30 DDL"
+      },
+      "investment": {
+        "tables": [
+          {
+            "id": "b612ba9d-aa8d-4948-b208-8b3f17c1210e",
+            "title": "Materiais (Faturamento Direto)",
+            "rows": [
+              {
+                "id": "36df33dd-45dc-47df-a667-e3b210c1fd83",
+                "item": "1",
+                "description": "Postes (Concreto Circular)\n- 6 CC 12m/1.000 daN\n- 2 CC 11m/1.500 daN\n- 5 CC 11m/600 daN\n- 1 CC 10m/600 daN",
+                "value": 39470
+              },
+              {
+                "id": "413e5409-8b18-46d2-9023-bf3fb0e3d251",
+                "item": "2",
+                "description": "Transformadores\n- 1 Transformador 75 kVA (13,8 kV | 220/127V)\n- 5 Transformadores 112,5 kVA (13,8 kV | 220/127V)",
+                "value": 116630
+              },
+              {
+                "id": "28571d67-ad8a-4742-932b-86c803a134dc",
+                "item": "3",
+                "description": "Frete (postes e transformadores)",
+                "value": 7900
+              }
+            ]
+          },
+          {
+            "id": "2d38b2dc-7f3a-49a8-9d16-7d0b708b3174",
+            "title": "Serviços (Empreitada Global)",
+            "rows": [
+              {
+                "id": "2546db5d-064a-40b0-b339-c937f5fc7e44",
+                "item": "1",
+                "description": "Serviços\n- Infraestrutura e Obras Civis\n- Montagem de Estruturas e Posteamento\n- Instalações Elétricas e Equipamentos\n- Comissionamento da RDU\n- Incluso deslocamento, alimentação da equipe técnica",
+                "value": 68000
+              },
+              {
+                "id": "c2e99866-c853-443f-a6f5-20ff72b24bd5",
+                "item": "2",
+                "description": "Materiais\n- Cabos, ferragens, iluminação pública, proteções, miscelâneas, etc.",
+                "value": 178500
+              },
+              {
+                "id": "ac13a293-19d0-4f62-82f7-8699a48b763a",
+                "item": "3",
+                "description": "Impostos e Encargos\n- IRPJ, CSLL, PIS, COFINS, ISS e demais encargos",
+                "value": 0,
+                "label": "Incluso"
+              }
+            ]
+          }
+        ]
+      },
+      "schedule": [
+        {
+          "id": "133774fd-7936-4b82-9228-8cf728da5b83",
+          "task": "Aprovação da Proposta Comercial 044/26 (até 10 dias)",
+          "responsible": "CLIENTE EXEMPLO",
+          "start": "18/05/26",
+          "end": "28/05/26"
+        },
+        {
+          "id": "1a6e14a1-0b3d-4708-898d-ba950dddd378",
+          "task": "Aquisição/fabricação dos materiais e entrega no local da obra (até 60 dias)",
+          "responsible": "Fornecedores",
+          "start": "28/05/26",
+          "end": "27/07/26"
+        },
+        {
+          "id": "92a57cc3-a54d-42a8-af07-24156e1c0489",
+          "task": "Execução da Obra (por residencial) (até 30 dias)",
+          "responsible": "Rucad Engenharia",
+          "start": "27/07/26",
+          "end": "26/08/26"
+        }
+      ],
+      "scheduleNotes": "1 - Considerando a disponibilidade de todos os materiais.\n2 - Para solicitar a ligação da unidade, a extensão de rede (se houver) deve estar concluída, bem como a execução do Ponto de Entrega, cuja responsabilidade pela execução é da Energisa MS e a mesma dispõe de 120 dias para execução.\n\nTEMPO ESTIMADO TOTAL 100 DIAS",
+      "touchedSections": {}
+    }
+  ],
+  "template": {
+    "id": "global-template",
+    "presentation": "Oferecemos soluções completas em assessoria, consultorias e laudos elétricos, com expertise em comissionamento de sistemas elétricos de potência, manutenção preventiva e corretiva de subestações e usinas fotovoltaicas. Atuamos na elaboração de projetos elétricos, SPDA, construção de subestações e redes de média e baixa tensão, tanto em áreas urbanas quanto rurais.\n\nNossa atuação também inclui a manutenção de grupos geradores, além de soluções em eficiência energética para otimizar o consumo e reduzir custos. Com foco na confiabilidade e segurança, realizamos comissionamento de transformadores, cabines primárias e sistemas de aterramento.\n\nNosso compromisso é entregar soluções técnicas de alta qualidade, com foco em inovação e sustentabilidade, para garantir a máxima performance e segurança nos sistemas elétricos.",
+    "bank": "Razão Social: EMPRESA EXEMPLO\nCNPJ: 00.000.000/0001-00\n\nBanco: 000 (Banco Exemplo)\nAgência: 0001",
+    "validity": "Esta proposta tem validade de 7 (sete) dias.",
+    "engineers": "Pessoa Exemplo\nEngenheiro Eletricista"
+  }
+}

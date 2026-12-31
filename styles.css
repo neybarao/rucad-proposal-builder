@@ -286,7 +286,7 @@ button:disabled {
 .page {
   position: relative;
   width: 210mm;
-  height: 297mm;
+  min-height: 297mm;
   max-width: 100%;
   margin: 0 auto;
   background-color: var(--surface);
@@ -319,14 +319,6 @@ button:disabled {
   grid-template-rows: 1fr;
   padding: 3cm 2cm 2cm 3cm;
   color: var(--foreground);
-}
-
-.cover-page::after {
-  content: none;
-}
-
-.cover-logo {
-  display: none;
 }
 
 .cover-content {
@@ -368,19 +360,6 @@ button:disabled {
 
 .content-page {
   padding: 3cm 2cm 2cm 3cm;
-}
-
-.doc-header {
-  display: none;
-}
-
-.doc-header img {
-  width: 104px;
-  height: auto;
-}
-
-.doc-footer {
-  display: none;
 }
 
 .letter-head {
@@ -508,7 +487,7 @@ button:disabled {
 .client-logo-card {
   display: grid;
   place-items: center;
-  min-height: 30px;
+  height: 36px;
   padding: 4px;
 }
 
@@ -579,14 +558,6 @@ button:disabled {
   display: inline;
 }
 
-.client-source {
-  margin-top: 8px;
-  padding: 9px 10px;
-  border: 1px dashed var(--border-strong);
-  color: var(--muted);
-  font-size: 11px;
-}
-
 .doc-table {
   width: 100%;
   border-collapse: separate;
@@ -655,7 +626,7 @@ button:disabled {
   text-align: center;
 }
 
-.schedule-tools {
+.row-actions {
   display: flex;
   align-items: center;
   justify-content: flex-end;
@@ -823,12 +794,14 @@ tr.drop-target td {
 .gantt-label strong,
 .gantt-label span {
   display: block;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
 }
 
 .gantt-label strong {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
   color: var(--foreground);
   font-size: 10.5px;
   line-height: 1.25;
@@ -913,6 +886,154 @@ tr.drop-target td {
   line-height: 1.15;
 }
 
+/* Régua invisível onde as folhas são medidas, com as mesmas regras da impressão. */
+#measure {
+  position: absolute;
+  top: 0;
+  left: -9999px;
+  display: flow-root;
+  width: 160mm;
+  visibility: hidden;
+}
+
+#measure :is(.row-tools, .section-remove, .ghost-add, .screen-only) {
+  display: none !important;
+}
+
+.page,
+.doc-section,
+.letter-head {
+  scroll-margin-top: 84px;
+}
+
+.block-edit,
+.cell-edit {
+  overflow-wrap: anywhere;
+}
+
+.editable:empty::before,
+.editable[data-placeholder]:has(> br:only-child)::before {
+  content: attr(data-placeholder);
+  color: var(--muted-2);
+  font-weight: 400;
+}
+
+.editable.invalid {
+  color: var(--danger);
+  background: #fdecec;
+  box-shadow: 0 0 0 1px var(--danger);
+}
+
+.save-state.error {
+  color: var(--danger);
+  font-weight: 700;
+}
+
+.notice {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 18px;
+  background: var(--blue-soft);
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.notice span {
+  flex: 1;
+}
+
+.notice .btn {
+  flex: 0 0 auto;
+  text-decoration: none;
+}
+
+.notice-warn {
+  background: var(--accent-weak);
+}
+
+.backup-box {
+  display: grid;
+  gap: 8px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.backup-box .section-title {
+  margin: 0;
+}
+
+.backup-box p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.backup-box.due p {
+  padding: 8px 10px;
+  border-left: 3px solid var(--accent);
+  background: var(--accent-weak);
+  color: var(--foreground);
+}
+
+#dialog {
+  width: min(560px, calc(100vw - 32px));
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  color: var(--foreground);
+}
+
+#dialog::backdrop {
+  background: rgba(2, 9, 19, 0.45);
+}
+
+#dialog h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+
+#dialog p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+#dialog ul {
+  display: grid;
+  gap: 6px;
+  max-height: 45dvh;
+  margin: 14px 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+.issue {
+  width: 100%;
+  padding: 9px 11px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--foreground);
+  font-size: 13px;
+  text-align: left;
+}
+
+.issue:hover {
+  background: var(--surface-subtle);
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
 .empty-state {
   width: min(720px, 100%);
   margin: 80px auto;
@@ -955,14 +1076,11 @@ tr.drop-target td {
 
   .page {
     width: 100%;
-    height: auto;
+    min-height: 0;
     aspect-ratio: 210 / 297;
+    overflow: clip;
   }
 
-  .doc-footer {
-    position: static;
-    margin-top: 30px;
-  }
 }
 
 @media print {
@@ -975,7 +1093,11 @@ tr.drop-target td {
   .row-tools,
   .section-remove,
   .ghost-add,
-  .client-source {
+  .notice,
+  .screen-only,
+  .gantt-warning,
+  #measure,
+  #dialog {
     display: none !important;
   }
 
@@ -991,6 +1113,8 @@ tr.drop-target td {
   .page {
     width: 210mm;
     height: 297mm;
+    min-height: 0;
+    aspect-ratio: auto;
     margin: 0;
     border: 0;
     box-shadow: none;
@@ -1009,8 +1133,17 @@ tr.drop-target td {
     break-after: auto;
   }
 
-  .editable:hover,
-  .editable:focus {
+  .editable:empty::before,
+  .editable[data-placeholder]:has(> br:only-child)::before {
+    content: none;
+  }
+
+  .note-block:is(:hover, :focus) {
+    background: var(--accent-weak);
+    box-shadow: none;
+  }
+
+  .editable:not(.invalid):not(.note-block):is(:hover, :focus) {
     background: transparent;
     box-shadow: none;
   }
